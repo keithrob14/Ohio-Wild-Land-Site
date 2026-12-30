@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Project Photos | Ohio Wild Land Services</title>
+  <meta name="description" content="Explore project photos from Ohio Wild Land Services, including wildlife habitat management, native landscaping, lawn conversions, and forest management.">
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:title" content="Project Photos | Ohio Wild Land Services">
+  <meta property="og:description" content="See examples of wildlife habitat restoration, native landscaping, and land management projects by Ohio Wild Land Services.">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="assets/img/OWLS_Logo.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/styles.css" rel="stylesheet">
+
+  <style>
+    .photos-page {
+      padding: 60px 0;
+    }
+
+    .photos-intro {
+      max-width: 800px;
+      margin: 0 auto 45px;
+      text-align: center;
+    }
+
+    .photo-category {
+      margin-bottom: 55px;
+    }
+
+    .photo-category h2 {
+      margin-bottom: 10px;
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    .photo-category p {
+      margin-bottom: 22px;
+    }
+
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .photo-item {
+      overflow: hidden;
+      border-radius: 8px;
+      background: #f5f5f5;
+      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    .photo-item img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .photo-item:hover img {
+      transform: scale(1.04);
+    }
+
+    .photo-caption {
+      padding: 12px 15px;
+      font-size: 14px;
+      text-align: center;
+    }
+
+    .photos-cta {
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 991px) {
+      .photo-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 575px) {
+      .photo-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .photos-page {
+        padding: 40px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header id="header" class="header d-flex align-items-center">
+    <div class="container-fluid container-xl d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center">
+        <img src="assets/img/OWLS_Logo.png" alt="Ohio Wild Land Services logo">
+      </a>
+
+      <nav id="navbar" class="navbar">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="photos.html" class="active" aria-current="page">Photos</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+        <i class="bi bi-list mobile-nav-toggle"></i>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Page Title -->
+    <section class="photos-page">
+      <div class="container">
+
+        <div class="photos-intro">
+          <h1>Our Projects</h1>
+          <p>
+            Take a look at some of our work across Ohio. From wildlife habitat
+            improvements and native landscaping to lawn conversions and forest
+            management, we help landowners create healthier, more functional
+            landscapes.
+          </p>
+        </div>
+
+        <!-- Wildlife Habitat Management -->
+        <section class="photo-category">
+          <h2>Wildlife Habitat Management</h2>
+          <p>
+            Habitat improvements designed to support wildlife, improve
+            biodiversity, and create healthier ecosystems.
+          </p>
+
+          <div class="photo-grid">
+            <div class="photo-item">
+              <img src="assets/img/photos/habitat-1.jpg"
+                   alt="Wildlife habitat management project">
+              <div class="photo-caption">Wildlife Habitat Improvement</div>
+            </div>
+
+            <div class="photo-item">
+              <img src="assets/img/photos/habitat-2.jpg"
+                   alt="Native vegetation in a restored wildlife habitat">
+              <div class="photo-caption">Native Habitat Restoration</div>
+            </div>
+
+            <div class="photo-item">
+              <img src="assets/img/photos/habitat-3.jpg"
+                   alt="Managed wildlife habitat landscape">
+              <div class="photo-caption">Habitat Management</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Native Landscaping -->
+        <section class="photo-category">
+          <h2>Native Landscaping</h2>
+          <p>
+            Beautiful, sustainable landscapes featuring native plants that
+            benefit pollinators and local wildlife.
+          </p>
+
+          <div class="photo-grid">
+            <div class="photo-item">
+              <img src="assets/img/photos/landscaping-1.jpg"
+                   alt="Residential native plant landscaping">
+              <div class="photo-caption">Native Plant Landscaping</div>
+            </div>
+
+            <div class="photo-item">
+              <img src="assets/img/photos/landscaping-2.jpg"
+                   alt="Native flowers in a residential landscape">
+              <div class="photo-caption">Native Flower Garden</div>
+            </div>
+
+            <div class="photo-item">
+              <img src="assets/img/photos/landscaping-3.jpg"
+                   alt="Established native landscaping project">
+              <div class="photo-caption">Established Native Landscape</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Lawn Conversions -->
+        <section class="photo-category">
+          <h2>Native Lawn Conversions</h2>
+          <p>
+            Replacing traditional turf with native grasses and wildflowers
+            to create lower-maintenance, wildlife-friendly spaces.
+          </p>
+
+          <div class="photo-grid">
+            <div class="photo-item">
+              <img src="assets/img/photos/lawn-1.jpg"
+                   alt="Native lawn conversion project">
+              <div class="photo-caption">Native Lawn Conversion</div>
+            </div>
+
+            <div class="photo-item">
+              <img src="assets/img/photos/lawn-2.jpg"
+                   alt="Native grasses growing in a converted lawn">
+              <div class="photo-caption">Native Grass Establishment</div>
+            </div>
+
+            <div class="photo-item">
+              <img src="assets/img/photos/lawn-3.jpg"
+                   alt="Wildflowers growing in a native lawn">
+              <div class="photo-caption">Wildflower Lawn</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Forest Management -->
+        <section class="photo-category">
+          <h2>Forest Management</h2>
+          <p>
+            Improving woodland health, forest structure, and wildlife habitat
+            through thoughtful land management.
+          </p>
+
+          <div class="photo-grid">
+            <div class="photo-item">
+              <img src="assets/img/photos/forest-1.jpg"
+                   alt="Forest management project">
+              <div class="photo-caption">Woodland Management</div>
+            </div>
+
+            <div class="photo-item">
+              <img src="assets/img/photos/forest-2.jpg"
+                   alt="Managed forest understory">
+              <div class="photo-caption">Forest Understory Improvement</div>
+            </div>
+
+            <div class="photo-item">
+              <img src="assets/img/photos/forest-3.jpg"
+                   alt="Healthy managed woodland">
+              <div class="photo-caption">Woodland Restoration</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Native Plants and Wildlife -->
+        <section class="photo-category">
+          <h2>Native Plants & Wildlife</h2>
+          <p>
+            A closer look at the native plants, pollinators, and wildlife
+            that benefit from healthy landscapes.
+          </p>
+
+          <div class="photo-grid">
+            <div class="photo-item">
+              <img src="assets/img/photos/native-1.jpg"
+                   alt="Native wildflowers in bloom">
+              <div class="photo-caption">Native Wildflowers</div>
+            </div>
+
+            <div class="photo-item">
+              <img src="assets/img/photos/native-2.jpg"
+                   alt="Pollinator visiting a native flower">
+              <div class="photo-caption">Pollinator Habitat</div>
+            </div>
+
+            <div class="photo-item">
+              <img src="assets/img/photos/native-3.jpg"
+                   alt="Native grasses and flowering plants">
+              <div class="photo-caption">Native Plant Communities</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Additional Projects -->
+        <section class="photo-category">
+          <h2>Additional Projects</h2>
+          <p>
+            Other land improvement projects and examples of our work.
+          </p>
+
+          <div class="photo-grid">
+            <div class="photo-item">
+              <img src="assets/img/photos/other-1.jpg"
+                   alt="Ohio Wild Land Services land improvement project">
+              <div class="photo-caption">Land Improvement</div>
+            </div>
+
+            <div class="photo-item">
+              <img src="assets/img/photos/other-2.jpg"
+                   alt="Outdoor land management project">
+              <div class="photo-caption">Land Management</div>
+            </div>
+
+            <div class="photo-item">
+              <img src="assets/img/photos/other-3.jpg"
+                   alt="Completed outdoor project">
+              <div class="photo-caption">Completed Project</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Contact CTA -->
+        <div class="photos-cta">
+          <h2>Have a Project in Mind?</h2>
+          <p>
+            Contact Ohio Wild Land Services to discuss how we can help
+            improve your property.
+          </p>
+          <a href="index.html#contact" class="btn btn-primary">
+            Contact Us
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer" class="footer">
+    <div class="container text-center">
+      <p>&copy; <span id="current-year"></span> Ohio Wild Land Services. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <a href="#" class="back-to-top d-flex align-items-center justify-content-center">
+    <i class="bi bi-arrow-up-short"></i>
+  </a>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+
+  <script>
+    document.getElementById("current-year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>

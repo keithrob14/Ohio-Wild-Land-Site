@@ -3,330 +3,1035 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <meta property="og:site_name" content="OHIO WILD LAND SERVICES">
-    <meta property="og:title" content="OHIO WILD LAND SERVICES">
-    <meta property="og:description"
-        content="keith robinson, land management, habitat management, conservation, native gardening, native plants, restoration, forestry work, land management work">
-    <meta name="robots" content="noodp,noydir" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <title>Ohio Wild Land Services | Land & Habitat Management</title>
 
-    <title>OHIO WILD LAND SERVICES</title>
+    <meta name="description" content="Ohio Wild Land Services helps landowners restore and manage native ecosystems through wildlife habitat management, native landscaping, lawn conversions, and forest management.">
+
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:site_name" content="Ohio Wild Land Services">
+    <meta property="og:title" content="Ohio Wild Land Services">
+    <meta property="og:description" content="Wildlife habitat management, native landscaping, conservation, and land restoration services in Ohio.">
+    <meta property="og:type" content="website">
+
     <link href="assets/img/OWLS_Logo.png" rel="icon">
     <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
-    <meta content="LAND and HABITAT MANAGEMENT" name="description">
-    <meta content="" name="keywords">
-
-
-
-    <!-- Template Main CSS File -->
-    <link rel="stylesheet" href="assets/css/styles.css">
-
-    <script src=""></script>
 
     <!-- Google Fonts -->
-    <link
-        href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Lato:400,300,700,900"
-        rel="stylesheet">
-
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap"
-        rel="stylesheet">
 
-    <!-- Vendor CSS Files -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css"
-        integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700|Lato:400,700,900" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Vendor CSS -->
     <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
     <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
     <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
     <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
-    <!--ads-->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5021650701472204"
-     crossorigin="anonymous"></script>
+    <!-- Main CSS -->
+    <link href="assets/css/styles.css" rel="stylesheet">
+
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5021650701472204" crossorigin="anonymous"></script>
 
     <style>
+
+        /* Landing Page */
+
         body {
-        font-family: Arial, sans-serif;
-        margin: 0;
-        padding: 0;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
         }
 
-        .container {
-        display: flex;
-        flex-wrap: wrap;
-        min-height: 20vh;
+        .landing-container {
+            display: flex;
+            flex-wrap: wrap;
+            min-height: 20vh;
         }
 
         .video-column {
-        flex: 1 1 50%;
-        padding: 20px;
-        box-sizing: border-box;
+            flex: 1 1 50%;
+            padding: 20px;
+            box-sizing: border-box;
         }
 
         .video-column iframe {
-        width: 100%;
-        height: 315px;
-        border: none;
+            width: 100%;
+            height: 315px;
+            border: none;
         }
 
         .text-column {
-        flex: 1 1 50%;
-        padding: 20px;
-        box-sizing: border-box;
-        display: flex;
-        align-items: center;
+            flex: 1 1 50%;
+            padding: 20px;
+            box-sizing: border-box;
+            display: flex;
+            align-items: center;
         }
 
         .text-column p {
-        font-size: 1.2rem;
-        line-height: 1.5;
+            font-size: 1.2rem;
+            line-height: 1.5;
         }
 
-        /* Make it stack vertically on smaller screens */
         @media (max-width: 768px) {
-        .container {
-            flex-direction: column;
+            .landing-container {
+                flex-direction: column;
+            }
+
+            .video-column iframe {
+                height: 250px;
+            }
         }
-        .video-column iframe {
-            height: 250px;
+
+
+        /* Photos Gallery */
+
+        .photos-section {
+            padding: 60px 20px;
+            margin: 20px 0;
         }
+
+        .photos-intro {
+            max-width: 800px;
+            margin: 0 auto 45px;
+            text-align: center;
         }
+
+        .photo-category {
+            margin-bottom: 55px;
+        }
+
+        .photo-category h3 {
+            margin-bottom: 10px;
+            font-size: 28px;
+            font-weight: 700;
+        }
+
+        .photo-category p {
+            margin-bottom: 22px;
+        }
+
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 20px;
+        }
+
+        .photo-item {
+            overflow: hidden;
+            border-radius: 8px;
+            background: #f5f5f5;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        .photo-item img {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+
+        .photo-item:hover img {
+            transform: scale(1.04);
+        }
+
+        .photo-caption {
+            padding: 12px 15px;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        .photos-cta {
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        #photos {
+            scroll-margin-top: 100px;
+        }
+
+        @media (max-width: 991px) {
+            .photo-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 575px) {
+            .photo-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .photos-section {
+                padding: 40px 15px;
+            }
+        }
+
     </style>
 
 </head>
 
+
 <body>
 
     <!-- ======= Header ======= -->
+
     <header id="header" class="fixed-top d-flex align-items-center">
+
         <div class="container d-flex align-items-center">
 
             <div class="logo me-auto">
-                <h1><a href="index.html">Ohio Wild Land Services</a></h1>
-                <!-- Uncomment below if you prefer to use an image logo -->
-                <!-- <a href="index.html"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>-->
+
+                <h1>
+                    <a href="#header">Ohio Wild Land Services</a>
+                </h1>
+
             </div>
 
             <nav id="navbar" class="navbar">
+
                 <ul>
-                    <li><a class="nav-link scrollto active" href="index.html">Home</a></li>
-                    <!--<li><a class="nav-link scrollto" href="#portfolio">Portfolio</a></li>-->
-                    <li><a class="nav-link scrollto" href="#services">Services</a></li>
-                    <!--<li><a class="nav-link scrollto" href="gallery.html">Gallery</a></li> -->
-                    <li><a class="nav-link scrollto" href="#contact">Contact</a></li>
+
+                    <li>
+                        <a class="nav-link scrollto active" href="#header">Home</a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link scrollto" href="#services">Services</a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link scrollto" href="#photos">Photos</a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link scrollto" href="#contact">Contact</a>
+                    </li>
+
                 </ul>
+
                 <i class="bi bi-list mobile-nav-toggle"></i>
-            </nav><!-- .navbar -->
+
+            </nav>
 
         </div>
-    </header><!-- End #header -->
+
+    </header>
+
+    <!-- End Header -->
+
 
     <main>
-      <!-- ======= Landing Page Section ======= -->
+
+        <!-- ======= Landing Page Section ======= -->
+
         <section style="padding-top: 150px;">
-            <div>
-                <div class="container">
-                    <div class="video-column">
-                        <iframe width="560" height="315" src="https://www.youtube.com/embed/XEl0ebGQ7No?si=JCQaXNW7IvH84T7o" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                    </div>
-                <div class="text-column">
-                    <p>
-                        Welcome to <b>Ohio Wild Land Services</b>! My goal with OWLS is to help landowners restore and maintain native ecosystems to maximize the ecological potential, regardless of the size of their property. Functional native ecosystems are becoming increasingly rare on the modern landscape, and hundreds of species of plants and animals depend on proper management in order to thrive and reproduce. Ohio consists of 95% private land, putting much of the responsibility of proper conservation in the hands of private landowners. My mission is to help these landowners steward their land by creating comprehensive restoration plans to revitalize wildlife habitat and bring productivity back to our landscape. 
-                    </p>
+
+            <div class="container landing-container">
+
+                <div class="video-column">
+
+                    <iframe
+                        width="560"
+                        height="315"
+                        src="https://www.youtube.com/embed/XEl0ebGQ7No?si=JCQaXNW7IvH84T7o"
+                        title="Ohio Wild Land Services introduction video"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+
                 </div>
+
+                <div class="text-column">
+
+                    <p>
+                        Welcome to <b>Ohio Wild Land Services</b>! My goal with OWLS is to help landowners restore and maintain native ecosystems to maximize the ecological potential, regardless of the size of their property. Functional native ecosystems are becoming increasingly rare on the modern landscape, and hundreds of species of plants and animals depend on proper management in order to thrive and reproduce.
+
+                        Ohio consists of 95% private land, putting much of the responsibility of proper conservation in the hands of private landowners. My mission is to help these landowners steward their land by creating comprehensive restoration plans to revitalize wildlife habitat and bring productivity back to our landscape.
+                    </p>
+
+                </div>
+
             </div>
-        </section> 
+
+        </section>
+
+        <!-- End Landing Page Section -->
 
 
-
-
+        <!-- ======= Services Section ======= -->
 
         <section id="services" class="services" style="margin: 20px;">
+
             <div data-aos="fade-up">
-      
-              <div class="section-header">
-                <h2 style="font-size: 35px;"><u>Services</u></h2>
-                <p style="font-size: 22px;">Here are some of the main services, please make a submission in the <a href="#contact">contact</a> section for any inquiries </p>
-              </div>
-      
-              <div class="row gy-4">
 
-                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-                    <div class="card-item">
-                      <div class="row">
-                        <div class="col-xl-6">
-                             <img src="assets/img/butterfly.jpg" alt="Wildlife Habitat" class="img-fluid">
+                <div class="section-header">
+
+                    <h2 style="font-size: 35px;"><u>Services</u></h2>
+
+                    <p style="font-size: 22px;">
+                        Here are some of the main services. Please make a submission in the
+                        <a href="#contact">contact</a> section for any inquiries.
+                    </p>
+
+                </div>
+
+
+                <div class="row gy-4">
+
+                    <!-- Wildlife Habitat Management -->
+
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+
+                        <div class="card-item">
+
+                            <div class="row">
+
+                                <div class="col-xl-6">
+
+                                    <img src="assets/img/butterfly.jpg"
+                                         alt="Wildlife habitat management"
+                                         class="img-fluid">
+
+                                </div>
+
+                                <div class="col-xl-6 d-flex align-items-center">
+
+                                    <div class="card-body">
+
+                                        <h4 class="card-title">
+                                            <b>Wildlife Habitat Management</b>
+                                        </h4>
+
+                                        <p>
+                                            I work with landowners on any scale to improve wildlife production and native diversity on the landscape. I'm a licensed herbicide applicator for invasive plant management and will work with any land maintenance project from bulldozing land clearings, to shrub/tree plantings. Watch some of our management practices
+                                            <a href="https://youtu.be/4-9pa_ePpvU">here</a>.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
                         </div>
-                        <div class="col-xl-6 d-flex align-items-center">
-                          <div class="card-body">
-                            <h4 class="card-title"><b>Wildlife Habitat Management</b></h4>
-                            <p>I work with landowners on any scale to improve wildlife production and native diversity on the landscape. I'm a licensed herbicide applicator for invasive plant control and can work with any land maintenance project from bulldozing land clearings, to shrub/tree plantings. Watch some of our management practices <a href="https://youtu.be/4-9pa_ePpvU">here</a>. </p>
-                          </div>
-                        </div>
-                      </div>
+
                     </div>
-                  </div><!-- End Card Item -->
 
-                  <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-                    <div class="card-item">
-                      <div class="row">
-                         <div class="col-xl-6">
-                             <img src="assets/img/landscape.JPG" alt="Landscaping" class="img-fluid">
+
+                    <!-- Residential Native Landscaping -->
+
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+
+                        <div class="card-item">
+
+                            <div class="row">
+
+                                <div class="col-xl-6">
+
+                                    <img src="assets/img/dwayne_fix.jpg"
+                                         alt="Residential native landscaping"
+                                         class="img-fluid">
+
+                                </div>
+
+                                <div class="col-xl-6 d-flex align-items-center">
+
+                                    <div class="card-body">
+
+                                        <h4 class="card-title">
+                                            <b>Residential Native Landscaping</b>
+                                        </h4>
+
+                                        <p>
+                                            I offer consulting and design/installation for
+                                            <a href="landscaping.html">native landscaping work</a>
+                                            and restoration of natural areas for landowners in residential and rural areas. Contact me for questions regarding native landscaping and landscape restoration projects.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
                         </div>
-                        <div class="col-xl-6 d-flex align-items-center">
-                          <div class="card-body">
-                            <h4 class="card-title"><b>Residential Native Landscaping</b></h4>
-                            <p>I offer consulting and design/installation for <a href="landscaping.html">native landscaping work</a> and restoration of natural areas for landowners in residential and rural areas. Contact me for questions regarding native landscaping, and landscape restoration projects. </p>
-                          </div>
-                        </div>
-                      </div>
+
                     </div>
-                  </div><!-- End Card Item -->
 
-                  <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-                    <div class="card-item">
-                      <div class="row">
-                        <div class="col-xl-6">
-                          <img src="assets/img/lawnConv.jpg" alt="Landscaping" class="img-fluid">
+
+                    <!-- Lawn Conversions -->
+
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+
+                        <div class="card-item">
+
+                            <div class="row">
+
+                                <div class="col-xl-6">
+
+                                    <img src="assets/img/lawnConv.jpg"
+                                         alt="Native lawn conversion"
+                                         class="img-fluid">
+
+                                </div>
+
+                                <div class="col-xl-6 d-flex align-items-center">
+
+                                    <div class="card-body">
+
+                                        <h4 class="card-title">
+                                            <b>Lawn Conversions</b>
+                                        </h4>
+
+                                        <p>
+                                            I work with landowners to design and implement lawn conversions to improve wildlife value and decrease maintenance time and cost for landowners. No matter the size, converting your lawn is a simple yet effective way of adding ecological value back to your land.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
                         </div>
-                        <div class="col-xl-6 d-flex align-items-center">
-                          <div class="card-body">
-                            <h4 class="card-title"><b>Lawn Conversions</b></h4>
-                            <p>I work with landowners to design and implement lawn conversions to improve wildlife value and decrease maintenance time and cost for landowners. No matter the size, converting your lawn is a simple yet effective way of adding ecological value back to your land. </p>
-                          </div>
-                        </div>
-                      </div>
+
                     </div>
-                  </div><!-- End Card Item -->
 
-                  <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-                    <div class="card-item">
-                      <div class="row">
-                        <div class="col-xl-6">
-                          <img src="assets/img/woods.jpg" alt="Landscaping" class="img-fluid">
+
+                    <!-- Forest Management -->
+
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+
+                        <div class="card-item">
+
+                            <div class="row">
+
+                                <div class="col-xl-6">
+
+                                    <img src="assets/img/woods.jpg"
+                                         alt="Forest management"
+                                         class="img-fluid">
+
+                                </div>
+
+                                <div class="col-xl-6 d-flex align-items-center">
+
+                                    <div class="card-body">
+
+                                        <h4 class="card-title">
+                                            <b>Forest Management</b>
+                                        </h4>
+
+                                        <p>
+                                            I am a licensed forestry pesticide applicator and can help landowners execute forest management plans including: non-native invasive species management, timber stand improvements, woodland basal reduction, etc. Please contact me to discuss how I can help you move toward your forestry goals as a landowner.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
                         </div>
-                        <div class="col-xl-6 d-flex align-items-center">
-                          <div class="card-body">
-                            <h4 class="card-title"><b>Forest Management</b></h4>
-                            <p>I am a licensed forestry pesticide applicator and can help landowners execute forest management plans including: non-native invasive species management, timber stand improvements, woodland basal reduction, etc. Please contact me to discuss how I can help you move toward your forestry goals as a landowner. </p>
-                          </div>
-                        </div>
-                      </div>
+
                     </div>
-                  </div><!-- End Card Item -->
 
-            </section>
+                </div>
 
-       
+            </div>
+
+        </section>
+
+        <!-- End Services Section -->
 
 
-        <!-- Contact Section -->
-        <section id="contact" class="contact">
+        <!-- ======= Photos Section ======= -->
+
+        <section id="photos" class="photos-section">
+
             <div class="container">
+
+                <div class="photos-intro">
+
+                    <h2 style="font-size: 35px;">
+                        <u>Our Projects</u>
+                    </h2>
+
+                    <p style="font-size: 18px;">
+                        Take a look at some of our work across Ohio. From wildlife habitat improvements and native landscaping to lawn conversions and forest management, we help landowners create healthier, more functional landscapes.
+                    </p>
+
+                </div>
+
+
+                <!-- Wildlife Habitat Management -->
+
+                <div class="photo-category">
+
+                    <h3>Wildlife Habitat Management</h3>
+
+                    <p>
+                        Habitat improvements designed to support wildlife, improve biodiversity, and create healthier ecosystems.
+                    </p>
+
+                    <div class="photo-grid">
+
+                        <div class="photo-item">
+
+                            <img src="assets/img/savanna.jpg"
+                                 alt="Wildlife habitat management project">
+
+                            <div class="photo-caption">
+                                Oak Savanna Restoration
+                            </div>
+
+                        </div>
+
+                        <div class="photo-item">
+
+                            <img src="assets/img/nativegrass.jpg"
+                                 alt="Native vegetation in a restored wildlife habitat">
+
+                            <div class="photo-caption">
+                                Native Grassland Establishment
+                            </div>
+
+                        </div>
+
+                        <div class="photo-item">
+
+                            <img src="assets/img/CRP.jpg"
+                                 alt="Managed wildlife habitat landscape">
+
+                            <div class="photo-caption">
+                                CRP Planting
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Native Landscaping -->
+
+                <div class="photo-category">
+
+                    <h3>Native Landscaping</h3>
+
+                    <p>
+                        Beautiful, sustainable landscapes featuring native plants that benefit pollinators and local wildlife.
+                    </p>
+
+                    <div class="photo-grid">
+
+                        <div class="photo-item">
+
+                            <img src="assets/img/layout_design.jpg"
+                                 alt="Residential native plant landscaping">
+
+                            <div class="photo-caption">
+                                Native Planting Conversion Design Layout
+                            </div>
+
+                        </div>
+
+                        <div class="photo-item">
+
+                            <img src="assets/img/pimpo_landscape.jpg"
+                                 alt="Native flowers in a residential landscape">
+
+                            <div class="photo-caption">
+                                Native Garden Conversion
+                            </div>
+
+                        </div>
+
+                        <div class="photo-item">
+
+                            <img src="assets/img/dwayne2.JPG"
+                                 alt="Established native landscaping project">
+
+                            <div class="photo-caption">
+                                Established Native Landscape
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Native Lawn Conversions -->
+
+                <div class="photo-category">
+
+                    <h3>Restoration & Native Conversions</h3>
+
+                    <p>
+                        Invasive plant removal for restoration of natural areas, and full-scale turf grass lawn conversions to improve wildlife productivity.
+                    </p>
+
+                    <div class="photo-grid">
+
+                        <div class="photo-item">
+
+                            <img src="assets/img/tims_BA.jpg"
+                                 alt="Native lawn conversion project">
+
+                            <div class="photo-caption">
+                                Invasive Management & Conservation of Natural Areas
+                            </div>
+
+                        </div>
+
+                        <div class="photo-item">
+
+                            <img src="assets/img/yardWide.JPG"
+                                 alt="Native grasses growing in a converted lawn">
+
+                            <div class="photo-caption">
+                                Native Grass Establishment
+                            </div>
+
+                        </div>
+
+                        <div class="photo-item">
+
+                            <img src="assets/img/yardWide2.JPG"
+                                 alt="Wildflowers growing in a native lawn">
+
+                            <div class="photo-caption">
+                                Lawn Conversion
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Forest Management -->
+
+                <div class="photo-category">
+
+                    <h3>Forest Management</h3>
+
+                    <p>
+                        Improving woodland health, forest structure, and wildlife habitat through thoughtful land management.
+                    </p>
+
+                    <div class="photo-grid">
+
+                        <div class="photo-item">
+
+                            <img src="assets/img/FrontWoods_BA.jpg"
+                                 alt="Forest management project">
+
+                            <div class="photo-caption">
+                                Forest Thinning
+                            </div>
+
+                        </div>
+
+                        <div class="photo-item">
+
+                            <img src="assets/img/group_opening.jpg"
+                                 alt="Managed forest understory">
+
+                            <div class="photo-caption">
+                                Group Opening in Closed Canopy Forest
+                            </div>
+
+                        </div>
+
+                        <div class="photo-item">
+
+                            <img src="assets/img/Shrubs_Home.jpg"
+                                 alt="Healthy managed woodland">
+
+                            <div class="photo-caption">
+                                Shrub/Tree Planting & Thicket Management
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Native Plants and Wildlife -->
+
+                <div class="photo-category">
+
+                    <h3>Native Plants & Wildlife</h3>
+
+                    <p>
+                        A closer look at the native plants, pollinators, and wildlife that benefit from healthy landscapes.
+                    </p>
+
+                    <div class="photo-grid">
+
+                        <div class="photo-item">
+
+                            <img src="assets/img/pollinator_harvey.jpg"
+                                 alt="Native wildflowers in bloom">
+
+                            <div class="photo-caption">
+                                Native Pollinator Establishment
+                            </div>
+
+                        </div>
+
+                        <div class="photo-item">
+
+                            <img src="assets/img/rare_plants.jpg"
+                                 alt="Pollinator visiting a native flower">
+
+                            <div class="photo-caption">
+                                Rare Plant Identification and Protection
+                            </div>
+
+                        </div>
+
+                        <div class="photo-item">
+
+                            <img src="assets/img/pine_meadow.jpg"
+                                 alt="Native grasses and flowering plants">
+
+                            <div class="photo-caption">
+                                Maximizing Diversity on the Landscape
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Additional Projects -->
+
+                <div class="photo-category">
+
+                    <h3>Additional Projects</h3>
+
+                    <p>
+                        Other land improvement projects and examples of our work.
+                    </p>
+
+                    <div class="photo-grid">
+
+                        <div class="photo-item">
+
+                            <img src="assets/img/clearcut.jpg"
+                                 alt="Ohio Wild Land Services land improvement project">
+
+                            <div class="photo-caption">
+                                Clearcutting for Early Successional Developement 
+                            </div>
+
+                        </div>
+
+                        <div class="photo-item">
+
+                            <img src="assets/img/honeysuckle_removal.jpg"
+                                 alt="Outdoor land management project">
+
+                            <div class="photo-caption">
+                                Honeysuckle Removal
+                            </div>
+
+                        </div>
+
+                        <div class="photo-item">
+
+                            <img src="assets/img/road_building.jpg"
+                                 alt="Completed outdoor project">
+
+                            <div class="photo-caption">
+                                Road Building & Fire Break Installation
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Contact Call to Action -->
+
+                <div class="photos-cta">
+
+                    <h2>Have a Project in Mind?</h2>
+
+                    <p>
+                        Contact Ohio Wild Land Services to discuss how we can help improve your property.
+                    </p>
+
+                    <a href="#contact" class="btn btn-primary scrollto">
+                        Contact Us
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- End Photos Section -->
+
+
+        <!-- ======= Contact Section ======= -->
+
+        <section id="contact" class="contact">
+
+            <div class="container">
+
                 <div class="col-lg-12" data-aos="fade-left" id="form">
 
                     <div class="section-header" data-aos="zoom-in">
+
                         <h2>Contact</h2>
-                        <h3>I would love to hear from you with any business inquiries!</h3>
+
+                        <h3>
+                            I would love to hear from you with any business inquiries!
+                        </h3>
+
                         <p>Contact info can be found below</p>
+
                     </div>
-                    <!--Ohiowildformspree22!-->
+
+
+                    <!-- Contact Form -->
+
                     <form action="https://formspree.io/f/xnqwrldr" method="post">
 
                         <div class="form-group row" style="padding-bottom: 5px;">
-                            <label for="FirstName" class="col-sm-2 col-form-label">First Name</label>
-                            <div class="col-sm-10"><input type="text" name="FirstName" class="form-control"
-                                    id="FirstName">
+
+                            <label for="FirstName" class="col-sm-2 col-form-label">
+                                First Name
+                            </label>
+
+                            <div class="col-sm-10">
+
+                                <input type="text"
+                                       name="FirstName"
+                                       class="form-control"
+                                       id="FirstName"
+                                       required>
+
                             </div>
+
                         </div>
 
-                        <div class="form-group row" style="padding-bottom: 5px;">
-                            <label for=" LastName" class="col-sm-2 col-form-label">Last Name</label>
-                            <div class="col-sm-10"><input type="text" name="LastName" class="form-control"
-                                    id="LastName"></div>
-                        </div>
 
                         <div class="form-group row" style="padding-bottom: 5px;">
-                            <label for=" County" class="col-sm-2 col-form-label">County</label>
-                            <div class="col-sm-10"><input type="text" name="County" class="form-control" id="County">
+
+                            <label for="LastName" class="col-sm-2 col-form-label">
+                                Last Name
+                            </label>
+
+                            <div class="col-sm-10">
+
+                                <input type="text"
+                                       name="LastName"
+                                       class="form-control"
+                                       id="LastName"
+                                       required>
+
                             </div>
+
                         </div>
 
-                        <div class="form-group row" style="padding-bottom: 5px;">
-                            <label for=" Email" class="col-sm-2 col-form-label">Email</label>
-                            <div class="col-sm-10"><input type="text" name="Email" class="form-control" id="Email">
-                            </div>
-                        </div>
 
                         <div class="form-group row" style="padding-bottom: 5px;">
-                            <label for=" PhoneNumber" class="col-sm-2 col-form-label">Phone Number</label>
-                            <div class="col-sm-10" style="margin-top:10px;"><input type="text" name="Phone Number"
-                                    class="form-control" id="PhoneNumber">
+
+                            <label for="County" class="col-sm-2 col-form-label">
+                                County
+                            </label>
+
+                            <div class="col-sm-10">
+
+                                <input type="text"
+                                       name="County"
+                                       class="form-control"
+                                       id="County">
+
                             </div>
+
                         </div>
+
+
+                        <div class="form-group row" style="padding-bottom: 5px;">
+
+                            <label for="Email" class="col-sm-2 col-form-label">
+                                Email
+                            </label>
+
+                            <div class="col-sm-10">
+
+                                <input type="email"
+                                       name="Email"
+                                       class="form-control"
+                                       id="Email"
+                                       required>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group row" style="padding-bottom: 5px;">
+
+                            <label for="PhoneNumber" class="col-sm-2 col-form-label">
+                                Phone Number
+                            </label>
+
+                            <div class="col-sm-10" style="margin-top: 10px;">
+
+                                <input type="tel"
+                                       name="Phone Number"
+                                       class="form-control"
+                                       id="PhoneNumber">
+
+                            </div>
+
+                        </div>
+
 
                         <div class="form-group">
 
-                            <label for="textdescription">Send me any questions or concerns, I will be happy to
-                                get back in touch with you.</label>
-                            <textarea name="description" class="form-control" id="textdescription" rows="8"></textarea>
+                            <label for="textdescription">
+                                Send me any questions or concerns, I will be happy to get back in touch with you.
+                            </label>
+
+                            <textarea name="description"
+                                      class="form-control"
+                                      id="textdescription"
+                                      rows="8">
+                            </textarea>
 
                         </div>
+
+
                         <div class="form-group">
 
-                            <label for="entity-select" style="padding-top: 5px;">Time of Job:</label>
-                            <select name=" entity" class="form-control" id="entity-select" style="padding-bottom: 5px;">
+                            <label for="job-time" style="padding-top: 5px;">
+                                Time of Job:
+                            </label>
+
+                            <select name="entity"
+                                    class="form-control"
+                                    id="job-time"
+                                    style="padding-bottom: 5px;">
+
                                 <option value="Past Job">Past Job</option>
                                 <option value="Current Job">Current Job</option>
                                 <option value="Future Job">Future Job</option>
                                 <option value="N/A">N/A</option>
+
                             </select>
 
                         </div>
+
 
                         <div class="form-group">
 
-                            <label for="entity-select" style="padding-top: 5px;">Reason for Contact:</label>
-                            <select name=" entity" class="form-control" id="entity-select" style="padding-bottom: 5px;">
-                                <option value="Sub-Contracting2">Sub-Contracting Land Management</option>
-                                <option value="Land Management">Land Management</option>
-                                <option value="Consulting">Consulting</option>
-                                <option value="General Inquiry">General Inquiry</option>
+                            <label for="contact-reason" style="padding-top: 5px;">
+                                Reason for Contact:
+                            </label>
+
+                            <select name="contact-reason"
+                                    class="form-control"
+                                    id="contact-reason"
+                                    style="padding-bottom: 5px;">
+
+                                <option value="Sub-Contracting Land Management">
+                                    Sub-Contracting Land Management
+                                </option>
+
+                                <option value="Land Management">
+                                    Land Management
+                                </option>
+
+                                <option value="Consulting">
+                                    Consulting
+                                </option>
+
+                                <option value="General Inquiry">
+                                    General Inquiry
+                                </option>
+
                             </select>
 
                         </div>
-                        <div>
-                            <input type="submit" style="margin-top: 5px;">
-                        </div>
 
+
+                        <div>
+
+                            <input type="submit"
+                                   value="Submit"
+                                   style="margin-top: 5px;">
+
+                        </div>
 
                     </form>
 
                 </div>
+
             </div>
+
         </section>
 
         <!-- End Contact Section -->
 
-
     </main>
+
+
+    <!-- ======= Footer ======= -->
 
     <footer>
 
     </footer>
 
-    <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i
-            class="bi bi-arrow-up-short"></i></a>
+
+    <!-- Back to Top -->
+
+    <a href="#header" class="back-to-top d-flex align-items-center justify-content-center">
+
+        <i class="bi bi-arrow-up-short"></i>
+
+    </a>
+
 
     <!-- Vendor JS Files -->
+
     <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
     <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+
     <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
     <script src="assets/vendor/php-email-form/validate.js"></script>
+
     <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+    <!-- Main JS -->
 
     <script src="assets/js/main.js"></script>
 
